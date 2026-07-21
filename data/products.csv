@@ -1,0 +1,31 @@
+PRODUCT_ID,PRODUCT_NAME,BUSINESS_AREA,PRODUCT_GROUP,LIST_PRICE,IS_ACTIVE
+P0001,Synthetic Product 01,Bioprocess,Filtration,10589.47,True
+P0002,Synthetic Product 02,Bioprocess,Fluid Management,4055.54,True
+P0003,Synthetic Product 03,Lab Products,Instruments,6514.56,True
+P0004,Synthetic Product 04,Lab Products,Consumables,8402.79,True
+P0005,Synthetic Product 05,Bioprocess,Filtration,7167.13,True
+P0006,Synthetic Product 06,Bioprocess,Fluid Management,9443.94,True
+P0007,Synthetic Product 07,Lab Products,Instruments,13430.08,True
+P0008,Synthetic Product 08,Lab Products,Consumables,10650.69,True
+P0009,Synthetic Product 09,Bioprocess,Filtration,1208.43,True
+P0010,Synthetic Product 10,Bioprocess,Fluid Management,9281.83,True
+P0011,Synthetic Product 11,Lab Products,Instruments,12655.63,True
+P0012,Synthetic Product 12,Lab Products,Consumables,2204.11,True
+P0013,Synthetic Product 13,Bioprocess,Filtration,12180.74,True
+P0014,Synthetic Product 14,Bioprocess,Fluid Management,8307.76,True
+P0015,Synthetic Product 15,Lab Products,Instruments,13797.14,True
+P0016,Synthetic Product 16,Lab Products,Consumables,14019.5,True
+P0017,Synthetic Product 17,Bioprocess,Filtration,2878.89,True
+P0018,Synthetic Product 18,Bioprocess,Fluid Management,6185.69,True
+P0019,Synthetic Product 19,Lab Products,Instruments,11086.38,True
+P0020,Synthetic Product 20,Lab Products,Consumables,1628.39,True
+P0021,Synthetic Product 21,Bioprocess,Filtration,5383.51,True
+P0022,Synthetic Product 22,Bioprocess,Fluid Management,4817.64,True
+P0023,Synthetic Product 23,Lab Products,Instruments,7278.98,True
+P0024,Synthetic Product 24,Lab Products,Consumables,1614.54,True
+P0025,Synthetic Product 25,Bioprocess,Filtration,5183.55,True
+P0026,Synthetic Product 26,Bioprocess,Fluid Management,1913.06,True
+P0027,Synthetic Product 27,Lab Products,Instruments,875.9,True
+P0028,Synthetic Product 28,Lab Products,Consumables,5050.13,True
+P0029,Synthetic Product 29,Bioprocess,Filtration,3684.14,True
+P0030,Synthetic Product 30,Bioprocess,Fluid Management,10108.85,True

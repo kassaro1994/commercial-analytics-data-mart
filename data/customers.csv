@@ -1,0 +1,61 @@
+CUSTOMER_ID,ACCOUNT_ID,CUSTOMER_NAME,REGION,COUNTRY_CODE,SEGMENT,IS_ACTIVE
+C0001,A0001,Synthetic Life Sciences 01,DACH,AT,Enterprise,True
+C0002,A0002,Synthetic Life Sciences 02,Southern Europe,IT,Growth,True
+C0003,A0003,Synthetic Life Sciences 03,Nordics,DK,Mid-Market,True
+C0004,A0004,Synthetic Life Sciences 04,North America,CA,Mid-Market,True
+C0005,A0005,Synthetic Life Sciences 05,DACH,DE,Enterprise,True
+C0006,A0006,Synthetic Life Sciences 06,Southern Europe,FR,Mid-Market,True
+C0007,A0007,Synthetic Life Sciences 07,Nordics,NO,Enterprise,True
+C0008,A0008,Synthetic Life Sciences 08,North America,US,Enterprise,True
+C0009,A0009,Synthetic Life Sciences 09,DACH,CH,Growth,True
+C0010,A0010,Synthetic Life Sciences 10,Southern Europe,ES,Growth,True
+C0011,A0011,Synthetic Life Sciences 11,Nordics,NO,Mid-Market,True
+C0012,A0012,Synthetic Life Sciences 12,North America,CA,Mid-Market,True
+C0013,A0013,Synthetic Life Sciences 13,DACH,DE,Growth,True
+C0014,A0014,Synthetic Life Sciences 14,Southern Europe,FR,Enterprise,True
+C0015,A0015,Synthetic Life Sciences 15,Nordics,NO,Mid-Market,True
+C0016,A0016,Synthetic Life Sciences 16,North America,US,Enterprise,True
+C0017,A0017,Synthetic Life Sciences 17,DACH,DE,Mid-Market,True
+C0018,A0018,Synthetic Life Sciences 18,Southern Europe,IT,Enterprise,True
+C0019,A0019,Synthetic Life Sciences 19,Nordics,NO,Enterprise,True
+C0020,A0020,Synthetic Life Sciences 20,North America,CA,Growth,True
+C0021,A0021,Synthetic Life Sciences 21,DACH,DE,Mid-Market,True
+C0022,A0022,Synthetic Life Sciences 22,Southern Europe,FR,Enterprise,True
+C0023,A0023,Synthetic Life Sciences 23,Nordics,NO,Mid-Market,True
+C0024,A0024,Synthetic Life Sciences 24,North America,CA,Growth,True
+C0025,A0025,Synthetic Life Sciences 25,DACH,CH,Mid-Market,True
+C0026,A0026,Synthetic Life Sciences 26,Southern Europe,FR,Mid-Market,True
+C0027,A0027,Synthetic Life Sciences 27,Nordics,SE,Enterprise,True
+C0028,A0028,Synthetic Life Sciences 28,North America,US,Enterprise,True
+C0029,A0029,Synthetic Life Sciences 29,DACH,AT,Enterprise,True
+C0030,A0030,Synthetic Life Sciences 30,Southern Europe,IT,Mid-Market,True
+C0031,A0031,Synthetic Life Sciences 31,Nordics,NO,Enterprise,True
+C0032,A0032,Synthetic Life Sciences 32,North America,US,Enterprise,True
+C0033,A0033,Synthetic Life Sciences 33,DACH,CH,Enterprise,True
+C0034,A0034,Synthetic Life Sciences 34,Southern Europe,ES,Enterprise,True
+C0035,A0035,Synthetic Life Sciences 35,Nordics,SE,Mid-Market,True
+C0036,A0036,Synthetic Life Sciences 36,North America,US,Growth,True
+C0037,A0037,Synthetic Life Sciences 37,DACH,DE,Mid-Market,True
+C0038,A0038,Synthetic Life Sciences 38,Southern Europe,IT,Enterprise,True
+C0039,A0039,Synthetic Life Sciences 39,Nordics,NO,Enterprise,True
+C0040,A0040,Synthetic Life Sciences 40,North America,US,Mid-Market,True
+C0041,A0041,Synthetic Life Sciences 41,DACH,AT,Growth,True
+C0042,A0042,Synthetic Life Sciences 42,Southern Europe,IT,Growth,True
+C0043,A0043,Synthetic Life Sciences 43,Nordics,SE,Enterprise,True
+C0044,A0044,Synthetic Life Sciences 44,North America,CA,Growth,True
+C0045,A0045,Synthetic Life Sciences 45,DACH,AT,Enterprise,True
+C0046,A0046,Synthetic Life Sciences 46,Southern Europe,IT,Growth,True
+C0047,A0047,Synthetic Life Sciences 47,Nordics,DK,Mid-Market,True
+C0048,A0048,Synthetic Life Sciences 48,North America,US,Enterprise,True
+C0049,A0049,Synthetic Life Sciences 49,DACH,CH,Enterprise,True
+C0050,A0050,Synthetic Life Sciences 50,Southern Europe,IT,Growth,True
+C0051,A0051,Synthetic Life Sciences 51,Nordics,SE,Mid-Market,True
+C0052,A0052,Synthetic Life Sciences 52,North America,CA,Mid-Market,True
+C0053,A0053,Synthetic Life Sciences 53,DACH,DE,Growth,True
+C0054,A0054,Synthetic Life Sciences 54,Southern Europe,FR,Enterprise,True
+C0055,A0055,Synthetic Life Sciences 55,Nordics,SE,Enterprise,True
+C0056,A0056,Synthetic Life Sciences 56,North America,CA,Mid-Market,True
+C0057,A0057,Synthetic Life Sciences 57,DACH,AT,Enterprise,True
+C0058,A0058,Synthetic Life Sciences 58,Southern Europe,FR,Mid-Market,True
+C0059,A0059,Synthetic Life Sciences 59,Nordics,NO,Mid-Market,True
+C0060,A0060,Synthetic Life Sciences 60,North America,CA,Mid-Market,True

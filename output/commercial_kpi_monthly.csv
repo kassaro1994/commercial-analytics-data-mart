@@ -1,0 +1,453 @@
+MONTH,REGION,BUSINESS_AREA,PRODUCT_GROUP,KPI_NAME,KPI_VALUE,RECORD_COUNT
+2024-02-01,Southern Europe,Lab Products,Instruments,OPEN_PIPELINE,26519.8,1
+2024-03-01,Nordics,Lab Products,Consumables,OPEN_PIPELINE,175728.56,1
+2024-03-01,North America,Lab Products,Instruments,OPEN_PIPELINE,120670.84,1
+2024-04-01,DACH,Lab Products,Consumables,OPEN_PIPELINE,46342.33,1
+2024-04-01,Nordics,Lab Products,Consumables,OPEN_PIPELINE,204006.97,1
+2024-04-01,Southern Europe,Bioprocess,Fluid Management,CLOSED_WON,69773.18,1
+2024-04-01,Southern Europe,Lab Products,Consumables,CLOSED_WON,453033.58,2
+2024-05-01,Nordics,Lab Products,Consumables,CLOSED_WON,342553.05,3
+2024-05-01,Nordics,Lab Products,Instruments,OPEN_PIPELINE,511581.66000000003,2
+2024-05-01,North America,Bioprocess,Filtration,ORDER_INTAKE,117427.15000000001,1
+2024-05-01,North America,Bioprocess,Fluid Management,CLOSED_WON,203404.40000000002,2
+2024-05-01,North America,Lab Products,Consumables,ORDER_INTAKE,23753.949999999997,1
+2024-05-01,North America,Lab Products,Instruments,ORDER_INTAKE,13703.72,1
+2024-05-01,Southern Europe,Bioprocess,Filtration,CLOSED_WON,176575.18,1
+2024-05-01,Southern Europe,Bioprocess,Filtration,OPEN_PIPELINE,283826.06,2
+2024-05-01,Southern Europe,Bioprocess,Fluid Management,OPEN_PIPELINE,274903.9,1
+2024-05-01,Southern Europe,Lab Products,Instruments,BACKLOG,10471.019999999999,1
+2024-05-01,Southern Europe,Lab Products,Instruments,ORDER_INTAKE,10471.019999999999,1
+2024-05-01,,Bioprocess,Filtration,OPEN_PIPELINE,17911.61,1
+2024-06-01,DACH,Bioprocess,Filtration,CLOSED_WON,33977.43,1
+2024-06-01,DACH,Bioprocess,Filtration,OPEN_PIPELINE,9492.67,1
+2024-06-01,Nordics,Bioprocess,Filtration,BACKLOG,4829.699999999999,1
+2024-06-01,Nordics,Bioprocess,Filtration,ORDER_INTAKE,12299.8,2
+2024-06-01,Nordics,Bioprocess,Fluid Management,ORDER_INTAKE,52786.76,1
+2024-06-01,Nordics,Lab Products,Consumables,ORDER_INTAKE,18490.989999999998,2
+2024-06-01,Nordics,Lab Products,Instruments,BACKLOG,4892.02,1
+2024-06-01,Nordics,Lab Products,Instruments,ORDER_INTAKE,74866.68,2
+2024-06-01,North America,Bioprocess,Filtration,ORDER_INTAKE,7109.43,1
+2024-06-01,North America,Bioprocess,Filtration,REVENUE,117427.15000000001,1
+2024-06-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,285498.37,2
+2024-06-01,North America,Bioprocess,Fluid Management,ORDER_INTAKE,15964.94,1
+2024-06-01,North America,Lab Products,Consumables,REVENUE,23753.949999999997,1
+2024-06-01,North America,Lab Products,Instruments,REVENUE,13703.72,1
+2024-06-01,Southern Europe,Bioprocess,Fluid Management,OPEN_PIPELINE,9091.92,1
+2024-06-01,,Lab Products,Instruments,CLOSED_WON,271085.81,1
+2024-07-01,DACH,Bioprocess,Fluid Management,BACKLOG,73626.84,2
+2024-07-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,81377.24,2
+2024-07-01,DACH,Lab Products,Consumables,BACKLOG,43887.24,1
+2024-07-01,DACH,Lab Products,Consumables,CLOSED_WON,141075.71,1
+2024-07-01,DACH,Lab Products,Consumables,OPEN_PIPELINE,254106.38,1
+2024-07-01,DACH,Lab Products,Consumables,ORDER_INTAKE,43887.24,1
+2024-07-01,DACH,Lab Products,Instruments,BACKLOG,3354.72,1
+2024-07-01,DACH,Lab Products,Instruments,ORDER_INTAKE,3354.72,1
+2024-07-01,Nordics,Bioprocess,Filtration,REVENUE,7470.1,2
+2024-07-01,Nordics,Bioprocess,Fluid Management,REVENUE,52786.76,1
+2024-07-01,Nordics,Lab Products,Consumables,OPEN_PIPELINE,288443.58999999997,2
+2024-07-01,Nordics,Lab Products,Consumables,REVENUE,18490.989999999998,2
+2024-07-01,Nordics,Lab Products,Instruments,REVENUE,69974.66,2
+2024-07-01,North America,Bioprocess,Filtration,REVENUE,7109.43,1
+2024-07-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,32480.45,1
+2024-07-01,North America,Bioprocess,Fluid Management,REVENUE,15964.94,1
+2024-07-01,,Bioprocess,Filtration,BACKLOG,25263.0,1
+2024-07-01,,Bioprocess,Filtration,OPEN_PIPELINE,30482.96,1
+2024-07-01,,Bioprocess,Filtration,ORDER_INTAKE,25263.0,1
+2024-07-01,,Lab Products,Consumables,BACKLOG,58980.219999999994,1
+2024-07-01,,Lab Products,Consumables,ORDER_INTAKE,58980.219999999994,1
+2024-07-01,,Lab Products,Instruments,BACKLOG,134992.91999999998,1
+2024-07-01,,Lab Products,Instruments,ORDER_INTAKE,134992.91999999998,1
+2024-08-01,DACH,Bioprocess,Filtration,BACKLOG,14475.09,1
+2024-08-01,DACH,Bioprocess,Filtration,OPEN_PIPELINE,192138.87,1
+2024-08-01,DACH,Bioprocess,Filtration,ORDER_INTAKE,28950.18,1
+2024-08-01,DACH,Bioprocess,Fluid Management,REVENUE,7750.4,1
+2024-08-01,DACH,Lab Products,Consumables,BACKLOG,23200.079999999998,1
+2024-08-01,DACH,Lab Products,Consumables,ORDER_INTAKE,42533.479999999996,1
+2024-08-01,DACH,Lab Products,Instruments,CLOSED_WON,63409.46,1
+2024-08-01,North America,Bioprocess,Filtration,BACKLOG,87649.43000000001,1
+2024-08-01,North America,Bioprocess,Filtration,ORDER_INTAKE,87649.43000000001,1
+2024-08-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,176984.23,1
+2024-08-01,North America,Lab Products,Consumables,BACKLOG,21998.04,1
+2024-08-01,North America,Lab Products,Consumables,OPEN_PIPELINE,62195.03,1
+2024-08-01,North America,Lab Products,Consumables,ORDER_INTAKE,21998.04,1
+2024-08-01,North America,Lab Products,Instruments,BACKLOG,7898.549999999999,1
+2024-08-01,North America,Lab Products,Instruments,CLOSED_WON,101697.17,1
+2024-08-01,North America,Lab Products,Instruments,ORDER_INTAKE,7898.549999999999,1
+2024-08-01,,Bioprocess,Fluid Management,OPEN_PIPELINE,203999.07,1
+2024-09-01,DACH,Bioprocess,Filtration,CLOSED_WON,113148.69,1
+2024-09-01,DACH,Bioprocess,Filtration,OPEN_PIPELINE,7282.45,1
+2024-09-01,DACH,Bioprocess,Filtration,REVENUE,14475.09,1
+2024-09-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,27332.76,1
+2024-09-01,DACH,Lab Products,Consumables,CLOSED_WON,38484.87,1
+2024-09-01,DACH,Lab Products,Consumables,REVENUE,19333.399999999998,1
+2024-09-01,DACH,Lab Products,Instruments,OPEN_PIPELINE,218682.26,1
+2024-09-01,DACH,Lab Products,Instruments,ORDER_INTAKE,138138.08000000002,1
+2024-09-01,Nordics,Bioprocess,Filtration,OPEN_PIPELINE,115665.64,1
+2024-09-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,346124.68,2
+2024-09-01,Southern Europe,Bioprocess,Filtration,BACKLOG,48596.2,1
+2024-09-01,Southern Europe,Bioprocess,Filtration,OPEN_PIPELINE,231277.84,1
+2024-09-01,Southern Europe,Bioprocess,Filtration,ORDER_INTAKE,97192.4,1
+2024-09-01,Southern Europe,Bioprocess,Filtration,REVENUE,48596.2,1
+2024-09-01,Southern Europe,Bioprocess,Fluid Management,BACKLOG,9292.14,1
+2024-09-01,Southern Europe,Bioprocess,Fluid Management,ORDER_INTAKE,13938.21,1
+2024-09-01,Southern Europe,Bioprocess,Fluid Management,REVENUE,4646.07,1
+2024-09-01,Southern Europe,Lab Products,Consumables,CLOSED_WON,221259.54,1
+2024-09-01,Southern Europe,Lab Products,Instruments,BACKLOG,53033.5,1
+2024-09-01,Southern Europe,Lab Products,Instruments,CLOSED_WON,269643.21,1
+2024-09-01,Southern Europe,Lab Products,Instruments,OPEN_PIPELINE,213083.39,1
+2024-09-01,Southern Europe,Lab Products,Instruments,ORDER_INTAKE,95460.3,1
+2024-09-01,Southern Europe,Lab Products,Instruments,REVENUE,42426.8,1
+2024-10-01,DACH,Bioprocess,Filtration,ORDER_INTAKE,39464.32,1
+2024-10-01,DACH,Bioprocess,Filtration,REVENUE,39464.32,1
+2024-10-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,1676.08,1
+2024-10-01,DACH,Bioprocess,Fluid Management,REVENUE,29008.839999999997,2
+2024-10-01,DACH,Lab Products,Consumables,CLOSED_WON,244588.24,1
+2024-10-01,DACH,Lab Products,Instruments,REVENUE,138138.08000000002,1
+2024-10-01,Nordics,Bioprocess,Filtration,OPEN_PIPELINE,270936.58,1
+2024-10-01,Nordics,Lab Products,Instruments,OPEN_PIPELINE,65284.38,1
+2024-10-01,North America,Bioprocess,Filtration,CLOSED_WON,128326.09,2
+2024-10-01,North America,Bioprocess,Fluid Management,BACKLOG,8645.760000000002,1
+2024-10-01,North America,Bioprocess,Fluid Management,ORDER_INTAKE,26831.46,2
+2024-10-01,North America,Bioprocess,Fluid Management,REVENUE,7204.8,1
+2024-10-01,North America,Lab Products,Consumables,BACKLOG,36527.340000000004,1
+2024-10-01,North America,Lab Products,Consumables,OPEN_PIPELINE,214933.47,1
+2024-10-01,North America,Lab Products,Consumables,ORDER_INTAKE,70889.43000000001,2
+2024-10-01,North America,Lab Products,Consumables,REVENUE,28186.810000000005,1
+2024-10-01,North America,Lab Products,Instruments,BACKLOG,42788.88,1
+2024-10-01,North America,Lab Products,Instruments,CLOSED_WON,86601.55,1
+2024-10-01,North America,Lab Products,Instruments,ORDER_INTAKE,158931.4,2
+2024-10-01,North America,Lab Products,Instruments,REVENUE,42788.88,1
+2024-11-01,DACH,Bioprocess,Filtration,BACKLOG,51809.880000000005,2
+2024-11-01,DACH,Bioprocess,Filtration,CLOSED_WON,139919.25,1
+2024-11-01,DACH,Bioprocess,Filtration,OPEN_PIPELINE,94672.67,1
+2024-11-01,DACH,Bioprocess,Filtration,ORDER_INTAKE,190953.95,3
+2024-11-01,DACH,Bioprocess,Filtration,REVENUE,26682.65,1
+2024-11-01,DACH,Bioprocess,Fluid Management,CLOSED_WON,235922.27,1
+2024-11-01,DACH,Lab Products,Consumables,ORDER_INTAKE,118097.88,1
+2024-11-01,DACH,Lab Products,Instruments,BACKLOG,69505.55,2
+2024-11-01,DACH,Lab Products,Instruments,CLOSED_WON,54758.42,1
+2024-11-01,DACH,Lab Products,Instruments,OPEN_PIPELINE,263315.27,1
+2024-11-01,DACH,Lab Products,Instruments,ORDER_INTAKE,139752.07,3
+2024-11-01,DACH,Lab Products,Instruments,REVENUE,40459.0,1
+2024-11-01,Nordics,Lab Products,Instruments,OPEN_PIPELINE,5381.2,1
+2024-11-01,North America,Bioprocess,Filtration,OPEN_PIPELINE,207301.05,1
+2024-11-01,North America,Bioprocess,Fluid Management,ORDER_INTAKE,90099.16,1
+2024-11-01,North America,Bioprocess,Fluid Management,REVENUE,10980.9,1
+2024-11-01,North America,Lab Products,Consumables,REVENUE,6175.28,1
+2024-11-01,North America,Lab Products,Instruments,ORDER_INTAKE,108127.09999999999,1
+2024-11-01,North America,Lab Products,Instruments,REVENUE,73353.64,1
+2024-11-01,Southern Europe,Bioprocess,Filtration,OPEN_PIPELINE,251997.26,2
+2024-11-01,,Bioprocess,Fluid Management,CLOSED_WON,257116.49,1
+2024-11-01,,Lab Products,Instruments,ORDER_INTAKE,33859.95,1
+2024-12-01,DACH,Bioprocess,Filtration,REVENUE,112461.42,2
+2024-12-01,DACH,Bioprocess,Fluid Management,CLOSED_WON,260352.37,1
+2024-12-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,101355.54,1
+2024-12-01,DACH,Lab Products,Consumables,REVENUE,118097.88,1
+2024-12-01,DACH,Lab Products,Instruments,OPEN_PIPELINE,171873.18,1
+2024-12-01,DACH,Lab Products,Instruments,ORDER_INTAKE,44914.3,1
+2024-12-01,DACH,Lab Products,Instruments,REVENUE,29787.520000000004,2
+2024-12-01,North America,Bioprocess,Fluid Management,CLOSED_WON,198426.35,1
+2024-12-01,North America,Bioprocess,Fluid Management,REVENUE,90099.16,1
+2024-12-01,North America,Lab Products,Instruments,OPEN_PIPELINE,91634.23,1
+2024-12-01,North America,Lab Products,Instruments,REVENUE,108127.09999999999,1
+2024-12-01,,Lab Products,Instruments,REVENUE,33859.95,1
+2025-01-01,DACH,Bioprocess,Fluid Management,BACKLOG,26257.379999999997,1
+2025-01-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,52514.759999999995,1
+2025-01-01,DACH,Bioprocess,Fluid Management,REVENUE,101355.54,1
+2025-01-01,DACH,Lab Products,Consumables,BACKLOG,65286.06,1
+2025-01-01,DACH,Lab Products,Consumables,OPEN_PIPELINE,194925.01,2
+2025-01-01,DACH,Lab Products,Consumables,ORDER_INTAKE,121245.54,1
+2025-01-01,DACH,Lab Products,Instruments,BACKLOG,29963.25,1
+2025-01-01,DACH,Lab Products,Instruments,CLOSED_WON,57506.83,1
+2025-01-01,DACH,Lab Products,Instruments,ORDER_INTAKE,53933.85,1
+2025-01-01,DACH,Lab Products,Instruments,REVENUE,44914.3,1
+2025-01-01,North America,Bioprocess,Fluid Management,BACKLOG,31771.4,1
+2025-01-01,North America,Bioprocess,Fluid Management,ORDER_INTAKE,80025.20000000001,2
+2025-01-01,North America,Bioprocess,Fluid Management,REVENUE,16482.4,1
+2025-01-01,North America,Lab Products,Consumables,ORDER_INTAKE,47084.399999999994,1
+2025-01-01,North America,Lab Products,Consumables,REVENUE,47084.399999999994,1
+2025-01-01,North America,Lab Products,Instruments,CLOSED_WON,172388.53,1
+2025-01-01,North America,Lab Products,Instruments,ORDER_INTAKE,25829.78,1
+2025-01-01,North America,Lab Products,Instruments,REVENUE,25829.78,1
+2025-01-01,Southern Europe,Bioprocess,Filtration,BACKLOG,4377.08,1
+2025-01-01,Southern Europe,Bioprocess,Filtration,CLOSED_WON,191784.53,1
+2025-01-01,Southern Europe,Bioprocess,Filtration,ORDER_INTAKE,14248.0,2
+2025-01-01,Southern Europe,Bioprocess,Filtration,REVENUE,9870.92,1
+2025-01-01,Southern Europe,Bioprocess,Fluid Management,CLOSED_WON,210687.67,1
+2025-01-01,Southern Europe,Lab Products,Consumables,BACKLOG,68610.41,1
+2025-01-01,Southern Europe,Lab Products,Consumables,OPEN_PIPELINE,267944.43,2
+2025-01-01,Southern Europe,Lab Products,Consumables,ORDER_INTAKE,68610.41,1
+2025-01-01,Southern Europe,Lab Products,Instruments,BACKLOG,116873.37,1
+2025-01-01,Southern Europe,Lab Products,Instruments,CLOSED_WON,95667.08,1
+2025-01-01,Southern Europe,Lab Products,Instruments,OPEN_PIPELINE,236829.94,1
+2025-01-01,Southern Europe,Lab Products,Instruments,ORDER_INTAKE,253889.08,2
+2025-01-01,Southern Europe,Lab Products,Instruments,REVENUE,137015.71,1
+2025-01-01,,Lab Products,Instruments,CLOSED_WON,45673.72,1
+2025-02-01,DACH,Bioprocess,Fluid Management,CLOSED_WON,269804.3,1
+2025-02-01,DACH,Bioprocess,Fluid Management,REVENUE,26257.379999999997,1
+2025-02-01,DACH,Lab Products,Consumables,REVENUE,55959.479999999996,1
+2025-02-01,DACH,Lab Products,Instruments,CLOSED_WON,182556.13,1
+2025-02-01,DACH,Lab Products,Instruments,REVENUE,23970.6,1
+2025-02-01,Nordics,Bioprocess,Filtration,ORDER_INTAKE,8710.32,1
+2025-02-01,Nordics,Bioprocess,Fluid Management,CLOSED_WON,69098.48,1
+2025-02-01,Nordics,Lab Products,Consumables,ORDER_INTAKE,8517.46,1
+2025-02-01,Nordics,Lab Products,Instruments,OPEN_PIPELINE,169859.83,1
+2025-02-01,North America,Bioprocess,Fluid Management,REVENUE,31771.4,1
+2025-02-01,Southern Europe,Bioprocess,Filtration,CLOSED_WON,261167.78,1
+2025-02-01,Southern Europe,Bioprocess,Filtration,OPEN_PIPELINE,34905.82,1
+2025-02-01,Southern Europe,Bioprocess,Filtration,ORDER_INTAKE,56116.53,1
+2025-02-01,Southern Europe,Bioprocess,Fluid Management,CLOSED_WON,191657.15,1
+2025-02-01,Southern Europe,Bioprocess,Fluid Management,ORDER_INTAKE,45760.2,1
+2025-03-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,8061.1,1
+2025-03-01,DACH,Lab Products,Consumables,ORDER_INTAKE,42484.82,1
+2025-03-01,DACH,Lab Products,Instruments,CLOSED_WON,273385.33,1
+2025-03-01,DACH,Lab Products,Instruments,ORDER_INTAKE,73334.1,1
+2025-03-01,Nordics,Bioprocess,Filtration,ORDER_INTAKE,108750.84000000001,1
+2025-03-01,Nordics,Bioprocess,Filtration,REVENUE,8710.32,1
+2025-03-01,Nordics,Bioprocess,Fluid Management,ORDER_INTAKE,5587.29,1
+2025-03-01,Nordics,Lab Products,Consumables,OPEN_PIPELINE,226469.74,1
+2025-03-01,Nordics,Lab Products,Consumables,ORDER_INTAKE,122731.08,1
+2025-03-01,Nordics,Lab Products,Consumables,REVENUE,8517.46,1
+2025-03-01,Nordics,Lab Products,Instruments,CLOSED_WON,137662.62,1
+2025-03-01,Nordics,Lab Products,Instruments,ORDER_INTAKE,19556.26,1
+2025-03-01,North America,Bioprocess,Filtration,CLOSED_WON,29855.9,1
+2025-03-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,43361.23,1
+2025-03-01,North America,Lab Products,Consumables,CLOSED_WON,173212.73,1
+2025-03-01,North America,Lab Products,Instruments,OPEN_PIPELINE,198876.8,1
+2025-03-01,Southern Europe,Bioprocess,Filtration,REVENUE,56116.53,1
+2025-03-01,Southern Europe,Bioprocess,Fluid Management,BACKLOG,10744.32,1
+2025-03-01,Southern Europe,Bioprocess,Fluid Management,CLOSED_WON,164316.2,1
+2025-03-01,Southern Europe,Bioprocess,Fluid Management,ORDER_INTAKE,10744.32,1
+2025-03-01,Southern Europe,Bioprocess,Fluid Management,REVENUE,45760.2,1
+2025-03-01,Southern Europe,Lab Products,Consumables,BACKLOG,16169.68,1
+2025-03-01,Southern Europe,Lab Products,Consumables,ORDER_INTAKE,16169.68,1
+2025-04-01,DACH,Bioprocess,Fluid Management,BACKLOG,11596.8,1
+2025-04-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,11596.8,1
+2025-04-01,DACH,Bioprocess,Fluid Management,REVENUE,8061.1,1
+2025-04-01,DACH,Lab Products,Consumables,REVENUE,42484.82,1
+2025-04-01,DACH,Lab Products,Instruments,CLOSED_WON,295267.27,1
+2025-04-01,DACH,Lab Products,Instruments,REVENUE,73334.1,1
+2025-04-01,Nordics,Bioprocess,Filtration,REVENUE,108750.84000000001,1
+2025-04-01,Nordics,Bioprocess,Fluid Management,OPEN_PIPELINE,233096.99,1
+2025-04-01,Nordics,Bioprocess,Fluid Management,REVENUE,5587.29,1
+2025-04-01,Nordics,Lab Products,Consumables,REVENUE,122731.08,1
+2025-04-01,Nordics,Lab Products,Instruments,REVENUE,19556.26,1
+2025-04-01,North America,Bioprocess,Filtration,OPEN_PIPELINE,408447.56,2
+2025-04-01,North America,Bioprocess,Filtration,ORDER_INTAKE,9738.88,1
+2025-04-01,North America,Bioprocess,Filtration,REVENUE,9738.88,1
+2025-04-01,North America,Lab Products,Consumables,BACKLOG,11333.84,1
+2025-04-01,North America,Lab Products,Consumables,OPEN_PIPELINE,48310.83,1
+2025-04-01,North America,Lab Products,Consumables,ORDER_INTAKE,11333.84,1
+2025-04-01,North America,Lab Products,Instruments,BACKLOG,102857.22,1
+2025-04-01,North America,Lab Products,Instruments,CLOSED_WON,149944.93,1
+2025-04-01,North America,Lab Products,Instruments,ORDER_INTAKE,148827.02000000002,2
+2025-04-01,North America,Lab Products,Instruments,REVENUE,45969.8,1
+2025-04-01,Southern Europe,Bioprocess,Filtration,CLOSED_WON,46573.35,1
+2025-04-01,Southern Europe,Bioprocess,Fluid Management,CLOSED_WON,80381.97,1
+2025-04-01,Southern Europe,Lab Products,Consumables,CLOSED_WON,247948.31,1
+2025-04-01,,Bioprocess,Filtration,CLOSED_WON,69865.6,1
+2025-05-01,North America,Lab Products,Consumables,OPEN_PIPELINE,292673.64,1
+2025-05-01,North America,Lab Products,Instruments,OPEN_PIPELINE,31897.4,1
+2025-05-01,Southern Europe,Bioprocess,Filtration,BACKLOG,2583.41,1
+2025-05-01,Southern Europe,Bioprocess,Filtration,CLOSED_WON,264270.92,1
+2025-05-01,Southern Europe,Bioprocess,Filtration,ORDER_INTAKE,5166.82,1
+2025-05-01,Southern Europe,Bioprocess,Fluid Management,OPEN_PIPELINE,197942.87,1
+2025-05-01,Southern Europe,Bioprocess,Fluid Management,ORDER_INTAKE,69533.95,1
+2025-05-01,Southern Europe,Lab Products,Consumables,BACKLOG,35037.64,1
+2025-05-01,Southern Europe,Lab Products,Consumables,CLOSED_WON,262927.19,2
+2025-05-01,Southern Europe,Lab Products,Consumables,OPEN_PIPELINE,135046.8,1
+2025-05-01,Southern Europe,Lab Products,Consumables,ORDER_INTAKE,73953.84,2
+2025-05-01,Southern Europe,Lab Products,Instruments,BACKLOG,63568.9,1
+2025-05-01,Southern Europe,Lab Products,Instruments,CLOSED_WON,212454.57,1
+2025-05-01,Southern Europe,Lab Products,Instruments,ORDER_INTAKE,314930.94,3
+2025-05-01,Southern Europe,Lab Products,Instruments,REVENUE,109920.7,1
+2025-05-01,,Lab Products,Consumables,OPEN_PIPELINE,102769.54,1
+2025-05-01,,Lab Products,Consumables,ORDER_INTAKE,18410.86,1
+2025-05-01,,Lab Products,Instruments,CLOSED_WON,88355.75,1
+2025-06-01,DACH,Bioprocess,Fluid Management,OPEN_PIPELINE,129284.5,1
+2025-06-01,DACH,Lab Products,Consumables,OPEN_PIPELINE,9093.42,1
+2025-06-01,Nordics,Bioprocess,Fluid Management,OPEN_PIPELINE,154797.38,1
+2025-06-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,111011.8,1
+2025-06-01,North America,Lab Products,Consumables,CLOSED_WON,36452.84,1
+2025-06-01,Southern Europe,Bioprocess,Filtration,BACKLOG,35696.91,1
+2025-06-01,Southern Europe,Bioprocess,Filtration,CLOSED_WON,166938.21,1
+2025-06-01,Southern Europe,Bioprocess,Filtration,ORDER_INTAKE,35696.91,1
+2025-06-01,Southern Europe,Bioprocess,Filtration,REVENUE,2583.41,1
+2025-06-01,Southern Europe,Bioprocess,Fluid Management,BACKLOG,31027.08,1
+2025-06-01,Southern Europe,Bioprocess,Fluid Management,ORDER_INTAKE,31027.08,1
+2025-06-01,Southern Europe,Bioprocess,Fluid Management,REVENUE,69533.95,1
+2025-06-01,Southern Europe,Lab Products,Consumables,REVENUE,38916.2,2
+2025-06-01,Southern Europe,Lab Products,Instruments,REVENUE,141441.34,2
+2025-06-01,,Lab Products,Consumables,REVENUE,18410.86,1
+2025-07-01,DACH,Bioprocess,Fluid Management,OPEN_PIPELINE,83058.48,1
+2025-07-01,Nordics,Bioprocess,Fluid Management,CLOSED_WON,52983.35,1
+2025-07-01,Nordics,Bioprocess,Fluid Management,OPEN_PIPELINE,19879.89,1
+2025-07-01,Nordics,Lab Products,Consumables,CLOSED_WON,223810.08,1
+2025-07-01,North America,Bioprocess,Filtration,OPEN_PIPELINE,22174.94,1
+2025-07-01,Southern Europe,Bioprocess,Filtration,OPEN_PIPELINE,298691.2,1
+2025-07-01,Southern Europe,Bioprocess,Fluid Management,CLOSED_WON,186881.97,1
+2025-08-01,DACH,Bioprocess,Fluid Management,CLOSED_WON,48623.65,1
+2025-08-01,DACH,Bioprocess,Fluid Management,OPEN_PIPELINE,241310.82,1
+2025-08-01,Nordics,Bioprocess,Filtration,OPEN_PIPELINE,214959.13,1
+2025-08-01,Nordics,Bioprocess,Filtration,ORDER_INTAKE,50156.8,1
+2025-08-01,Nordics,Bioprocess,Fluid Management,ORDER_INTAKE,50524.53,1
+2025-08-01,Nordics,Lab Products,Consumables,BACKLOG,25429.060000000005,1
+2025-08-01,Nordics,Lab Products,Consumables,CLOSED_WON,52216.81,1
+2025-08-01,Nordics,Lab Products,Consumables,ORDER_INTAKE,38143.590000000004,1
+2025-08-01,Nordics,Lab Products,Instruments,BACKLOG,125289.80000000002,1
+2025-08-01,Nordics,Lab Products,Instruments,CLOSED_WON,37684.65,1
+2025-08-01,Nordics,Lab Products,Instruments,OPEN_PIPELINE,152754.03,1
+2025-08-01,Nordics,Lab Products,Instruments,ORDER_INTAKE,340747.72,2
+2025-08-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,218424.2,1
+2025-08-01,North America,Lab Products,Consumables,CLOSED_WON,214343.7,1
+2025-08-01,Southern Europe,Lab Products,Consumables,OPEN_PIPELINE,35962.24,1
+2025-08-01,Southern Europe,Lab Products,Instruments,OPEN_PIPELINE,40086.38,1
+2025-09-01,DACH,Lab Products,Consumables,OPEN_PIPELINE,26908.62,1
+2025-09-01,Nordics,Bioprocess,Filtration,CLOSED_WON,15436.59,1
+2025-09-01,Nordics,Bioprocess,Filtration,REVENUE,50156.8,1
+2025-09-01,Nordics,Bioprocess,Fluid Management,REVENUE,50524.53,1
+2025-09-01,Nordics,Lab Products,Consumables,REVENUE,12714.53,1
+2025-09-01,Nordics,Lab Products,Instruments,REVENUE,215457.91999999998,2
+2025-09-01,North America,Bioprocess,Filtration,BACKLOG,42420.06,1
+2025-09-01,North America,Bioprocess,Filtration,CLOSED_WON,71400.99,1
+2025-09-01,North America,Bioprocess,Filtration,ORDER_INTAKE,140935.64,2
+2025-09-01,North America,Bioprocess,Filtration,REVENUE,42420.06,1
+2025-09-01,North America,Bioprocess,Fluid Management,BACKLOG,76969.29000000001,1
+2025-09-01,North America,Bioprocess,Fluid Management,CLOSED_WON,163445.75,1
+2025-09-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,236577.51,1
+2025-09-01,North America,Bioprocess,Fluid Management,ORDER_INTAKE,111548.79000000001,2
+2025-09-01,North America,Lab Products,Consumables,BACKLOG,4654.41,1
+2025-09-01,North America,Lab Products,Consumables,OPEN_PIPELINE,41861.14,1
+2025-09-01,North America,Lab Products,Consumables,ORDER_INTAKE,20692.67,2
+2025-09-01,North America,Lab Products,Instruments,BACKLOG,112918.08,2
+2025-09-01,North America,Lab Products,Instruments,ORDER_INTAKE,196001.34,3
+2025-09-01,North America,Lab Products,Instruments,REVENUE,21080.88,1
+2025-09-01,Southern Europe,Bioprocess,Filtration,OPEN_PIPELINE,33425.24,1
+2025-09-01,Southern Europe,Bioprocess,Fluid Management,CLOSED_WON,75593.56,1
+2025-09-01,Southern Europe,Lab Products,Instruments,OPEN_PIPELINE,355980.20999999996,2
+2025-10-01,DACH,Bioprocess,Fluid Management,CLOSED_WON,29620.51,1
+2025-10-01,Nordics,Bioprocess,Filtration,CLOSED_WON,65820.26,1
+2025-10-01,Nordics,Bioprocess,Fluid Management,CLOSED_WON,260228.23,1
+2025-10-01,Nordics,Lab Products,Consumables,CLOSED_WON,258141.07,1
+2025-10-01,Nordics,Lab Products,Instruments,ORDER_INTAKE,300428.9,2
+2025-10-01,Nordics,Lab Products,Instruments,REVENUE,60745.41,1
+2025-10-01,North America,Bioprocess,Filtration,REVENUE,56095.52,1
+2025-10-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,66276.09,1
+2025-10-01,North America,Bioprocess,Fluid Management,REVENUE,34579.5,1
+2025-10-01,North America,Lab Products,Consumables,REVENUE,16038.26,1
+2025-10-01,North America,Lab Products,Instruments,OPEN_PIPELINE,151209.74,1
+2025-10-01,North America,Lab Products,Instruments,REVENUE,62002.38,1
+2025-10-01,Southern Europe,Lab Products,Consumables,CLOSED_WON,231646.25,1
+2025-10-01,Southern Europe,Lab Products,Consumables,ORDER_INTAKE,5075.8,1
+2025-11-01,DACH,Bioprocess,Filtration,CLOSED_WON,253042.59,1
+2025-11-01,DACH,Bioprocess,Filtration,OPEN_PIPELINE,156988.51,1
+2025-11-01,DACH,Bioprocess,Fluid Management,OPEN_PIPELINE,164738.39,1
+2025-11-01,Nordics,Bioprocess,Filtration,BACKLOG,87334.58999999998,1
+2025-11-01,Nordics,Bioprocess,Filtration,CLOSED_WON,124406.71,1
+2025-11-01,Nordics,Bioprocess,Filtration,ORDER_INTAKE,159329.28999999998,1
+2025-11-01,Nordics,Bioprocess,Filtration,REVENUE,71994.7,1
+2025-11-01,Nordics,Lab Products,Consumables,BACKLOG,61810.91999999999,1
+2025-11-01,Nordics,Lab Products,Consumables,ORDER_INTAKE,162612.96999999997,2
+2025-11-01,Nordics,Lab Products,Consumables,REVENUE,51509.1,1
+2025-11-01,Nordics,Lab Products,Instruments,BACKLOG,24993.100000000002,1
+2025-11-01,Nordics,Lab Products,Instruments,OPEN_PIPELINE,241382.33,1
+2025-11-01,Nordics,Lab Products,Instruments,ORDER_INTAKE,105493.62,2
+2025-11-01,Nordics,Lab Products,Instruments,REVENUE,259677.97,2
+2025-11-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,104735.31,1
+2025-11-01,Southern Europe,Bioprocess,Filtration,BACKLOG,35263.81,1
+2025-11-01,Southern Europe,Bioprocess,Filtration,OPEN_PIPELINE,264061.98,1
+2025-11-01,Southern Europe,Bioprocess,Filtration,ORDER_INTAKE,35263.81,1
+2025-11-01,Southern Europe,Lab Products,Consumables,BACKLOG,44882.799999999996,1
+2025-11-01,Southern Europe,Lab Products,Consumables,CLOSED_WON,36901.16,1
+2025-11-01,Southern Europe,Lab Products,Consumables,ORDER_INTAKE,44882.799999999996,1
+2025-11-01,Southern Europe,Lab Products,Consumables,REVENUE,5075.8,1
+2025-11-01,Southern Europe,Lab Products,Instruments,BACKLOG,65535.68,1
+2025-11-01,Southern Europe,Lab Products,Instruments,ORDER_INTAKE,124742.61,1
+2025-11-01,,Bioprocess,Fluid Management,CLOSED_WON,84455.09,1
+2025-11-01,,Bioprocess,Fluid Management,ORDER_INTAKE,165294.52999999997,1
+2025-12-01,DACH,Bioprocess,Filtration,BACKLOG,17608.68,1
+2025-12-01,DACH,Bioprocess,Filtration,OPEN_PIPELINE,106072.71,1
+2025-12-01,DACH,Bioprocess,Filtration,ORDER_INTAKE,35217.36,1
+2025-12-01,DACH,Lab Products,Instruments,CLOSED_WON,195982.08,1
+2025-12-01,Nordics,Bioprocess,Fluid Management,CLOSED_WON,251674.47,1
+2025-12-01,Nordics,Bioprocess,Fluid Management,OPEN_PIPELINE,178887.4,1
+2025-12-01,Nordics,Lab Products,Consumables,REVENUE,49292.95,1
+2025-12-01,Nordics,Lab Products,Instruments,REVENUE,60506.04,1
+2025-12-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,135996.36000000002,2
+2025-12-01,North America,Lab Products,Consumables,OPEN_PIPELINE,91021.3,1
+2025-12-01,Southern Europe,Bioprocess,Fluid Management,OPEN_PIPELINE,201517.67,1
+2025-12-01,Southern Europe,Lab Products,Instruments,OPEN_PIPELINE,263467.35,1
+2025-12-01,Southern Europe,Lab Products,Instruments,REVENUE,59206.93,1
+2025-12-01,,Bioprocess,Fluid Management,REVENUE,165294.52999999997,1
+2026-01-01,DACH,Bioprocess,Filtration,CLOSED_WON,110130.61,1
+2026-01-01,DACH,Bioprocess,Filtration,OPEN_PIPELINE,37262.68,1
+2026-01-01,DACH,Bioprocess,Filtration,ORDER_INTAKE,151738.44,1
+2026-01-01,DACH,Bioprocess,Filtration,REVENUE,17608.68,1
+2026-01-01,DACH,Bioprocess,Fluid Management,OPEN_PIPELINE,166031.61,1
+2026-01-01,DACH,Lab Products,Consumables,CLOSED_WON,260497.17,1
+2026-01-01,DACH,Lab Products,Consumables,OPEN_PIPELINE,139817.56,1
+2026-01-01,DACH,Lab Products,Consumables,ORDER_INTAKE,45837.82,1
+2026-01-01,DACH,Lab Products,Instruments,CLOSED_WON,215141.9,1
+2026-01-01,DACH,Lab Products,Instruments,ORDER_INTAKE,120965.7,1
+2026-01-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,31333.25,1
+2026-01-01,Southern Europe,Lab Products,Instruments,CLOSED_WON,80178.3,1
+2026-01-01,,Bioprocess,Filtration,OPEN_PIPELINE,217951.29,1
+2026-01-01,,Bioprocess,Fluid Management,OPEN_PIPELINE,85976.71,1
+2026-02-01,DACH,Bioprocess,Filtration,BACKLOG,9419.899999999998,1
+2026-02-01,DACH,Bioprocess,Filtration,ORDER_INTAKE,14129.849999999999,1
+2026-02-01,DACH,Bioprocess,Filtration,REVENUE,156448.39,2
+2026-02-01,DACH,Bioprocess,Fluid Management,BACKLOG,83795.59,2
+2026-02-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,159877.45,2
+2026-02-01,DACH,Bioprocess,Fluid Management,REVENUE,76081.85999999999,2
+2026-02-01,DACH,Lab Products,Consumables,REVENUE,45837.82,1
+2026-02-01,DACH,Lab Products,Instruments,REVENUE,120965.7,1
+2026-02-01,Nordics,Lab Products,Instruments,OPEN_PIPELINE,207374.4,1
+2026-02-01,Southern Europe,Bioprocess,Filtration,BACKLOG,25400.950000000004,1
+2026-02-01,Southern Europe,Bioprocess,Filtration,ORDER_INTAKE,47552.98,1
+2026-02-01,Southern Europe,Bioprocess,Filtration,REVENUE,22152.03,1
+2026-02-01,Southern Europe,Bioprocess,Fluid Management,CLOSED_WON,29920.2,1
+2026-02-01,Southern Europe,Lab Products,Instruments,BACKLOG,35098.68,1
+2026-02-01,Southern Europe,Lab Products,Instruments,ORDER_INTAKE,70197.36,1
+2026-02-01,Southern Europe,Lab Products,Instruments,REVENUE,35098.68,1
+2026-03-01,DACH,Bioprocess,Fluid Management,OPEN_PIPELINE,6188.81,1
+2026-03-01,Nordics,Bioprocess,Fluid Management,CLOSED_WON,19726.72,1
+2026-03-01,Nordics,Bioprocess,Fluid Management,OPEN_PIPELINE,190280.35,1
+2026-03-01,North America,Bioprocess,Filtration,OPEN_PIPELINE,62876.87,1
+2026-03-01,Southern Europe,Bioprocess,Filtration,ORDER_INTAKE,106398.62,1
+2026-03-01,Southern Europe,Lab Products,Consumables,ORDER_INTAKE,79249.56,1
+2026-03-01,,Lab Products,Consumables,OPEN_PIPELINE,100294.68,1
+2026-04-01,DACH,Lab Products,Consumables,CLOSED_WON,86371.7,1
+2026-04-01,DACH,Lab Products,Consumables,OPEN_PIPELINE,49249.45,1
+2026-04-01,Nordics,Lab Products,Consumables,CLOSED_WON,251846.21,1
+2026-04-01,Nordics,Lab Products,Consumables,OPEN_PIPELINE,20289.0,1
+2026-04-01,Southern Europe,Bioprocess,Filtration,REVENUE,106398.62,1
+2026-04-01,Southern Europe,Bioprocess,Fluid Management,CLOSED_WON,257635.19,1
+2026-04-01,Southern Europe,Lab Products,Consumables,REVENUE,79249.56,1
+2026-04-01,Southern Europe,Lab Products,Instruments,CLOSED_WON,139537.5,1
+2026-04-01,,Bioprocess,Filtration,OPEN_PIPELINE,278477.01,1
+2026-05-01,DACH,Bioprocess,Filtration,BACKLOG,84209.13,1
+2026-05-01,DACH,Bioprocess,Filtration,ORDER_INTAKE,84209.13,1
+2026-05-01,DACH,Bioprocess,Fluid Management,BACKLOG,77365.20000000001,1
+2026-05-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,77365.20000000001,1
+2026-05-01,Nordics,Lab Products,Instruments,OPEN_PIPELINE,314995.67000000004,3
+2026-05-01,North America,Bioprocess,Fluid Management,OPEN_PIPELINE,98305.85,1
+2026-05-01,Southern Europe,Bioprocess,Filtration,OPEN_PIPELINE,259106.01,1
+2026-05-01,Southern Europe,Bioprocess,Filtration,ORDER_INTAKE,109556.19,1
+2026-05-01,Southern Europe,Bioprocess,Fluid Management,ORDER_INTAKE,58572.32,1
+2026-05-01,Southern Europe,Lab Products,Consumables,CLOSED_WON,181695.25,1
+2026-05-01,Southern Europe,Lab Products,Consumables,ORDER_INTAKE,23121.18,2
+2026-06-01,DACH,Bioprocess,Filtration,OPEN_PIPELINE,288372.92,1
+2026-06-01,DACH,Bioprocess,Fluid Management,CLOSED_WON,9311.26,1
+2026-06-01,North America,Bioprocess,Fluid Management,CLOSED_WON,104616.78,1
+2026-06-01,North America,Lab Products,Consumables,OPEN_PIPELINE,209226.07,1
+2026-06-01,Southern Europe,Bioprocess,Filtration,OPEN_PIPELINE,46281.47,1
+2026-06-01,Southern Europe,Bioprocess,Filtration,REVENUE,109556.19,1
+2026-06-01,Southern Europe,Bioprocess,Fluid Management,OPEN_PIPELINE,66172.57,1
+2026-06-01,Southern Europe,Bioprocess,Fluid Management,REVENUE,58572.32,1
+2026-06-01,Southern Europe,Lab Products,Consumables,REVENUE,23121.18,2
+2026-06-01,Southern Europe,Lab Products,Instruments,CLOSED_WON,65683.89,1
+2026-07-01,DACH,Bioprocess,Fluid Management,BACKLOG,44174.89,1
+2026-07-01,DACH,Bioprocess,Fluid Management,ORDER_INTAKE,44174.89,1
+2026-07-01,Southern Europe,Lab Products,Consumables,BACKLOG,2792.76,1
+2026-07-01,Southern Europe,Lab Products,Consumables,ORDER_INTAKE,4189.14,1
+2026-07-01,Southern Europe,Lab Products,Consumables,REVENUE,1396.38,1
